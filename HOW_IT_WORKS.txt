@@ -1,0 +1,162 @@
+================================================================
+        STOCKTWIT STOCK ANALYZER — HOW IT WORKS
+        A plain-English guide for everyday users
+================================================================
+
+
+WHAT DOES THIS APP DO?
+----------------------
+This app automatically scans the internet to find stocks that
+people are actively talking about, then analyses each one using
+real financial data to help you decide whether it might be worth
+buying. Think of it as a research assistant that does hours of
+stock homework in a couple of minutes.
+
+
+WHERE DOES THE DATA COME FROM?
+-------------------------------
+The app pulls information from two places:
+
+  1. STOCKTWITS — a social media platform used by traders and
+     investors to discuss stocks in real time. The app reads
+     the most talked-about stocks on there right now.
+
+  2. YAHOO FINANCE (via yfinance) — a trusted financial data
+     source used to fetch real stock prices, company info,
+     analyst opinions, and historical price charts.
+
+No data is made up or estimated — everything comes directly
+from these live sources each time you click Refresh.
+
+
+HOW TO USE THE APP
+------------------
+  1. Launch the app by running Main.py.
+
+  2. Click the "Refresh Data" button in the top right.
+     The app will spend 1–3 minutes fetching and analysing
+     the top 20 most-discussed stocks. A progress bar shows
+     what it is doing.
+
+  3. The table fills in with the top 20 stocks, sorted from
+     best opportunity to worst (highest Good-Buy score first).
+
+  4. Click any stock row to see a detailed breakdown at the
+     bottom of the screen.
+
+
+UNDERSTANDING THE TABLE COLUMNS
+---------------------------------
+  #            — Rank (1 = best opportunity overall)
+  Ticker       — The stock's short code (e.g. AAPL = Apple)
+  Company      — The full company name
+  Price        — The current live stock price
+  Category     — What type of stock it is (see Categories below)
+  Good-Buy     — How strong a buying opportunity it is (0–10)
+  DD Rating    — How strong the company's fundamentals are (0–10)
+  Risk         — How risky the stock is (0–10, lower is safer)
+
+COLOUR GUIDE FOR RATINGS:
+  Green  = strong / positive
+  Amber  = moderate / neutral
+  Red    = weak / high risk
+
+
+UNDERSTANDING THE CATEGORIES
+------------------------------
+  BUY NOW     — Strong ratings + analyst approval + not overpriced.
+                These are the app's top picks right now.
+
+  VALUE       — Underpriced compared to what the company is worth.
+                Good for patient investors looking for a bargain.
+
+  LONG-TERM   — Large, growing companies worth holding for years.
+                Lower risk, slower but steadier gains.
+
+  SHORT-TERM  — Stocks gaining momentum right now.
+                Higher potential reward, but higher risk too.
+
+  MAIN        — Everything else that didn't fit a specific category.
+                Still worth looking at, just less clearly defined.
+
+
+UNDERSTANDING THE DETAIL PANEL (bottom section)
+-------------------------------------------------
+When you click a stock, three cards appear:
+
+  ┌─ STOCK INFO ────────────────────────────────────────────┐
+  │  Shows the company name, live price, sector, and how    │
+  │  many people were talking about it on Stocktwits.       │
+  └─────────────────────────────────────────────────────────┘
+
+  ┌─ PRICE PROJECTIONS ─────────────────────────────────────┐
+  │  These are estimated future prices based on the stock's │
+  │  own historical trend line. Six time horizons shown:    │
+  │                                                         │
+  │    1 Week   1 Month   6 Months                          │
+  │    1 Year   2 Years   3 Years                           │
+  │                                                         │
+  │  Green % = projected to go UP from today's price        │
+  │  Red %   = projected to go DOWN from today's price      │
+  │                                                         │
+  │  IMPORTANT: These are trend-based estimates only, not   │
+  │  guaranteed. The stock market is unpredictable — always │
+  │  do your own research before investing.                 │
+  └─────────────────────────────────────────────────────────┘
+
+  ┌─ SIGNALS ───────────────────────────────────────────────┐
+  │  A row of key financial indicators:                     │
+  │                                                         │
+  │  Good-Buy    Overall buying score (green = good)        │
+  │  DD Score    Company fundamentals score (green = good)  │
+  │  Risk        Risk level (green = low risk)              │
+  │  RSI         Momentum indicator. Above 70 = overbought  │
+  │              (may drop soon). Below 30 = oversold       │
+  │              (may rise soon). 40–65 is the sweet spot.  │
+  │  P/E         Price-to-Earnings ratio. Lower generally   │
+  │              means the stock is cheaper relative to     │
+  │              its profits.                               │
+  │  Mkt Cap     Total value of the company                 │
+  │  Analyst Tgt The average price that professional Wall   │
+  │              Street analysts think the stock will reach │
+  │  Rec         Analyst consensus: Strong Buy / Buy /      │
+  │              Hold / Sell                                │
+  │  Rev Growth  How fast the company's revenue is growing  │
+  │              year over year (green = growing)           │
+  │  Short Int.  % of people betting the stock will fall.   │
+  │              Above 15% = a lot of pessimism (red)       │
+  └─────────────────────────────────────────────────────────┘
+
+
+SORTING THE TABLE
+-----------------
+Click any column header to sort by that column.
+Click "Good-Buy" to re-sort by best opportunity.
+Click "Price" to sort highest to lowest price.
+
+
+THE TABS
+--------
+Switch between tabs to filter by category:
+  All Stocks  — everything the app found
+  Buy Now     — top picks for immediate consideration
+  Value       — bargain stocks
+  Long-Term   — steady growth stocks
+  Short-Term  — momentum plays
+  Main        — everything else
+
+
+A NOTE ON INVESTING
+--------------------
+This app is a research and screening tool — it is NOT financial
+advice. The ratings, projections, and signals are based on
+publicly available data and mathematical models, but no tool
+can predict the stock market with certainty.
+
+Always consult a licensed financial advisor before making
+investment decisions. Never invest money you cannot afford to lose.
+
+
+================================================================
+                    ENJOY THE APP!
+================================================================

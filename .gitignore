@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+edgar_cache/
+ticker_list.json
+.vscode/
